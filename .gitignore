@@ -1,0 +1,9 @@
+# Real targets, tokens and results stay off GitHub
+config.json
+.env
+report*.md
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/

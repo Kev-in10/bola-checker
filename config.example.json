@@ -1,0 +1,27 @@
+{
+  "base_url": "http://127.0.0.1:5050",
+  "profile_path": "/api/me",
+  "extra_headers": {},
+  "checks": [
+    {
+      "name": "Order details",
+      "path": "/api/orders/101",
+      "private_text": "alice@example.test"
+    },
+    {
+      "name": "Receipt",
+      "path": "/api/receipts/101",
+      "private_text": "alice@example.test"
+    },
+    {
+      "name": "Invoice",
+      "path": "/api/invoices/101",
+      "private_text": "alice@example.test"
+    },
+    {
+      "name": "Delivery address",
+      "path": "/api/addresses/101",
+      "private_text": "alice@example.test"
+    }
+  ]
+}
